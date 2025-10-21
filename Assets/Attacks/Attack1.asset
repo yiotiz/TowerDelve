@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a005fee1a92a4f2d961a2061d9ca873, type: 3}
+  m_Name: Attack1
+  m_EditorClassIdentifier: 
+  animatorOv: {fileID: 22100000, guid: 79f77cdbaae6b476b93c18cb1746e326, type: 2}
+  damage: 5
+  swingSFX: {fileID: 8300000, guid: bc38de1d1ff774cc294e79e4cc7f15a2, type: 3}
+  swingVFX: {fileID: 158789456559184324, guid: 87167b19fb4a32a4e8e4f2c5f40a40b3, type: 3}
